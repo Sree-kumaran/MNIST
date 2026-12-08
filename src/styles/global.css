@@ -1,0 +1,66 @@
+:root {
+  --bg-main: #0D0C1D;
+  --bg-secondary: #161B33;
+  --accent-primary: #474973;
+  --accent-secondary: #A69CAC;
+  --surface-light: #F1DAC4;
+
+  --border-subtle: rgba(166, 156, 172, 0.16);
+  --border-medium: rgba(166, 156, 172, 0.28);
+  --text-muted: rgba(166, 156, 172, 0.78);
+  --surface-elevated: rgba(22, 27, 51, 0.85);
+
+  --status-connected: #7CD992;
+  --status-error: #F28B82;
+  --status-warning: #F1DAC4;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-main);
+  color: var(--surface-light);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 18% 10%, rgba(71, 73, 115, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 84% 85%, rgba(22, 27, 51, 0.7) 0%, transparent 50%);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--surface-light);
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}

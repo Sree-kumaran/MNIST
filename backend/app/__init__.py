@@ -1,0 +1,1 @@
+"""DigitMind FastAPI backend package."""
